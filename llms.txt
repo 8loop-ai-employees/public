@@ -1,3 +1,26 @@
-# 8loop AI Employees
+# 8loop
 
-> Add your llms.txt content here.
+> 8loop is a Voice AI platform that automates customer-facing conversations across sales, support, and collections. It is built for BFSI, lending, and NBFCs in India — with regional-language voice agents and compliance-aware collections workflows — and also serves real estate, insurance, and healthcare.
+
+8loop's AI voice agents are designed to clone the communication style of your best-performing reps, so teams can scale outbound sales, collections and recovery, and customer support without adding headcount. Primary market: Indian financial services. The platform emphasizes natural, human-like voice conversations, multilingual (Indian-language) support, and integration with existing contact-center infrastructure.
+
+## Core pages
+- [Home](https://www.8loop.ai/): Platform overview — AI voice agents for sales, support, and collections
+- [AI Experience / Studio](https://www.8loop.ai/aiexperience): Experience 8loop's voice AI live
+- [BFSI](https://www.8loop.ai/bfsi): Voice AI for banking, financial services, insurance, and lending
+- [Book a demo](https://www.8loop.ai/book-a-demo): Talk to the 8loop team
+
+## Comparisons
+- [8loop vs Greylabs](https://www.8loop.ai/compare/8loop-vs-greylabs): How 8loop compares to Greylabs
+- [8loop vs Fundamento](https://www.8loop.ai/compare/8loop-vs-fundamento): How 8loop compares to Fundamento
+- [8loop vs Arrowhead](https://www.8loop.ai/compare/8loop-vs-arrowhead): How 8loop compares to Arrowhead
+
+## Blog (blog.8loop.ai)
+- [8loop Blog](https://blog.8loop.ai/): Guides on AI voice agents, debt collection, cloud telephony, and CX automation in India
+- [Best Debt Collection Software in India](https://blog.8loop.ai/best-debt-collection-software-india/)
+- [Cloud Telephony Providers in India](https://blog.8loop.ai/cloud-telephony-providers-india/)
+
+## Legal
+- [Privacy Policy](https://www.8loop.ai/privacy-policy)
+- [Terms of Service](https://www.8loop.ai/terms-of-service)
+- [Cookie Policy](https://www.8loop.ai/cookie-policy)
