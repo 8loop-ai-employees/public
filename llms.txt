@@ -1,13 +1,15 @@
 # 8loop
 
-> 8loop is a Voice AI platform that automates customer-facing conversations across sales, support, and collections. It is built for BFSI, lending, and NBFCs in India — with regional-language voice agents and compliance-aware collections workflows — and also serves real estate, insurance, and healthcare.
+> 8loop is an AI customer ops team — AI agents (AI employees) that engage, qualify, support, and convert across every channel (voice, WhatsApp, chat, email, SMS), in every language, around the clock. Built for BFSI, lending, and NBFCs in India — with compliance-aware, regional-language workflows — and also serving insurance, healthcare, and real estate. 8loop runs the full customer journey: acquisition, onboarding, support, upsell, renewal, and collections.
 
-8loop's AI voice agents are designed to clone the communication style of your best-performing reps, so teams can scale outbound sales, collections and recovery, and customer support without adding headcount. Primary market: Indian financial services. The platform emphasizes natural, human-like voice conversations, multilingual (Indian-language) support, and integration with existing contact-center infrastructure.
+Don't buy software — hire your AI customer ops team. You don't configure 8loop; you brief it like a new hire. It learns first from your CRM, past conversations, your best agents' playbooks, and your SOPs, then works the full lifecycle across every channel and language — so your human team handles only the high-judgment moments and the warm, ready-to-convert conversations. It never starts from zero: full memory carries across every interaction, so customers never repeat themselves. Live on your existing telephony (Exotel, Ozonetel, Knowlarity) in about two weeks. Primary market: Indian financial services.
+
+**Proof:** at Oro Money (lending), 8loop delivered 15.5× productivity per caller, 70% lower cost per conversion, and 3× more customers reached daily, across four languages — live in production within two weeks.
 
 ## Core pages
-- [Home](https://www.8loop.ai/): Platform overview — AI voice agents for sales, support, and collections
-- [AI Experience / Studio](https://www.8loop.ai/aiexperience): Experience 8loop's voice AI live
-- [BFSI](https://www.8loop.ai/bfsi): Voice AI for banking, financial services, insurance, and lending
+- [Home](https://www.8loop.ai/): Your AI customer ops team — AI agents that qualify, support, and convert across sales, support, and collections
+- [AI Experience / Studio](https://www.8loop.ai/aiexperience): Experience 8loop's AI agents live
+- [BFSI](https://www.8loop.ai/bfsi): AI customer-ops agents for banking, financial services, insurance, and lending
 - [Book a demo](https://www.8loop.ai/book-a-demo): Talk to the 8loop team
 
 ## Comparisons
@@ -16,7 +18,7 @@
 - [8loop vs Arrowhead](https://www.8loop.ai/compare/8loop-vs-arrowhead): How 8loop compares to Arrowhead
 
 ## Blog (blog.8loop.ai)
-- [8loop Blog](https://blog.8loop.ai/): Guides on AI voice agents, debt collection, cloud telephony, and CX automation in India
+- [8loop Blog](https://blog.8loop.ai/): Guides on AI customer engagement, debt collection, cloud telephony, and CX automation in India
 - [Best Debt Collection Software in India](https://blog.8loop.ai/best-debt-collection-software-india/)
 - [Cloud Telephony Providers in India](https://blog.8loop.ai/cloud-telephony-providers-india/)
 
@@ -24,3 +26,9 @@
 - [Privacy Policy](https://www.8loop.ai/privacy-policy)
 - [Terms of Service](https://www.8loop.ai/terms-of-service)
 - [Cookie Policy](https://www.8loop.ai/cookie-policy)
+
+<!-- Notes for you before hosting:
+     1. Add a contact email + a public pricing URL here once available (AI buying-agents look for both).
+     2. Host at https://www.8loop.ai/llms.txt. Framer's API can't add this file — set it via the Framer
+        editor's custom-code/hosting, a redirect to a hosted file, or serve it from your CDN/proxy.
+     3. Optionally add /llms-full.txt with fuller page/post context (your Ghost blog already does this). -->
