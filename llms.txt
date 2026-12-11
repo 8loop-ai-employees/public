@@ -1,34 +1,50 @@
 # 8loop
 
-> 8loop is an AI customer ops team — AI agents (AI employees) that engage, qualify, support, and convert across every channel (voice, WhatsApp, chat, email, SMS), in every language, around the clock. Built for BFSI, lending, and NBFCs in India — with compliance-aware, regional-language workflows — and also serving insurance, healthcare, and real estate. 8loop runs the full customer journey: acquisition, onboarding, support, upsell, renewal, and collections.
+> 8loop builds AI coworkers for customer conversations. A team sets one goal it already tracks, such as loans funded, policies renewed or appointments kept, and the coworker calls, texts and chats with each customer until they reach it. 8loop serves financial services, insurance, healthcare and retail teams, and runs live today with lenders and financial services firms in India.
 
-Don't buy software — hire your AI customer ops team. You don't configure 8loop; you brief it like a new hire. It learns first from your CRM, past conversations, your best agents' playbooks, and your SOPs, then works the full lifecycle across every channel and language — so your human team handles only the high-judgment moments and the warm, ready-to-convert conversations. It never starts from zero: full memory carries across every interaction, so customers never repeat themselves. Live on your existing telephony (Exotel, Ozonetel, Knowlarity) in about two weeks. Primary market: Indian financial services.
+Key facts:
 
-**Proof:** at Oro Money (lending), 8loop delivered 15.5× productivity per caller, 70% lower cost per conversion, and 3× more customers reached daily, across four languages — live in production within two weeks.
+- What it is: AI coworkers that each own one business outcome and decide who to contact, when, and on which channel.
+- Channels: voice calls, SMS, WhatsApp and web chat, with one memory across channels so customers never repeat themselves.
+- Languages: English, Spanish, Hindi, French and Portuguese, with Indian regional languages for teams in India.
+- Teams it works with: sales, customer service, collections, renewals, patient access, billing and customer experience.
+- Chief: 8loop's AI coach reads every conversation, finds where customers stall and why, and proposes a change. Each change is proven in simulation, then with a small group, then with everyone. Nothing goes live without the team's approval.
+- Compliance: consent records, contact limits, calling windows, DNC scrubbing and one-tap opt-out are standard. Every conversation is scored and kept in an exportable log with recordings.
+- Data: customer records and conversations stay in the customer's own account.
+- Getting started: pick a coworker trained for the industry, show it how the team works, set the goal and go live, typically in days.
+- Company: Eightloop Innovations Inc., Lewes, Delaware, USA. Contact: care@8loop.ai.
 
-## Core pages
-- [Home](https://www.8loop.ai/): Your AI customer ops team — AI agents that qualify, support, and convert across sales, support, and collections
-- [AI Experience / Studio](https://www.8loop.ai/aiexperience): Experience 8loop's AI agents live
-- [BFSI](https://www.8loop.ai/bfsi): AI customer-ops agents for banking, financial services, insurance, and lending
-- [Book a demo](https://www.8loop.ai/book-a-demo): Talk to the 8loop team
+Results from customers:
 
-## Comparisons
-- [8loop vs Greylabs](https://www.8loop.ai/compare/8loop-vs-greylabs): How 8loop compares to Greylabs
-- [8loop vs Fundamento](https://www.8loop.ai/compare/8loop-vs-fundamento): How 8loop compares to Fundamento
-- [8loop vs Arrowhead](https://www.8loop.ai/compare/8loop-vs-arrowhead): How 8loop compares to Arrowhead
+- Oro Money (lending, India): 15.5x productivity per caller, 70% lower cost per conversion and 3x more customers reached each day, across four languages.
+- Equentis (financial services, India): one AI agent called 30,000 dormant leads in 18 calling days.
+- A multi-location hospital group (healthcare, patient access): 35% of no-shows rebooked and attended; 40% of after-hours inquiries booked and kept.
 
-## Blog (blog.8loop.ai)
-- [8loop Blog](https://blog.8loop.ai/): Guides on AI customer engagement, debt collection, cloud telephony, and CX automation in India
-- [Best Debt Collection Software in India](https://blog.8loop.ai/best-debt-collection-software-india/)
-- [Cloud Telephony Providers in India](https://blog.8loop.ai/cloud-telephony-providers-india/)
+## Company
 
-## Legal
-- [Privacy Policy](https://www.8loop.ai/privacy-policy)
-- [Terms of Service](https://www.8loop.ai/terms-of-service)
-- [Cookie Policy](https://www.8loop.ai/cookie-policy)
+- [8loop home](https://www.8loop.ai/): AI coworkers for sales, service and collections conversations, by industry
+- [About 8loop, for AI assistants](https://www.8loop.ai/llm-info): the full plain-language summary, with what the coworker does in each industry
+- [Book a demo](https://calendly.com/avaneesh-8loop/30min): 8loop runs a coworker on a scenario from your own team
 
-<!-- Notes for you before hosting:
-     1. Add a contact email + a public pricing URL here once available (AI buying-agents look for both).
-     2. Host at https://www.8loop.ai/llms.txt. Framer's API can't add this file — set it via the Framer
-        editor's custom-code/hosting, a redirect to a hosted file, or serve it from your CDN/proxy.
-     3. Optionally add /llms-full.txt with fuller page/post context (your Ghost blog already does this). -->
+## Customer stories
+
+- [Equentis: 30,000 leads in 18 calling days](https://blog.8loop.ai/reimagining-outbound-how-equentis-contacted-30-000-leads-in-18-days-using-8loops-ai-voice-agent/)
+
+## Guides
+
+- [Best voice AI for collection agencies' inbound calls](https://blog.8loop.ai/best-voice-ai-collection-agency-inbound-calls/)
+- [Voice AI for customer support: judge it by what stays resolved](https://blog.8loop.ai/voice-ai-customer-support/)
+- [Where AI sales calls break, and what moved the number](https://blog.8loop.ai/ai-sales-calls/)
+- [Which voice AI platforms handle pre-procedure prep calls](https://blog.8loop.ai/voice-ai-pre-procedure-prep-calls/)
+- [How to measure AI agent performance: outcomes, not activity](https://blog.8loop.ai/how-to-measure-ai-agent-performance/)
+- [Spotlight: AI call monitoring that shows why a call missed](https://blog.8loop.ai/ai-call-monitoring/)
+- [The case for AI coworkers](https://blog.8loop.ai/ai-coworker/)
+- [What is an AI calling agent? How Indian lenders automate outbound calls](https://blog.8loop.ai/what-is-an-ai-calling-agent/)
+- [Best debt collection software in India](https://blog.8loop.ai/best-debt-collection-software-india/)
+
+## Optional
+
+- [8loop blog](https://blog.8loop.ai/): guides for lenders, collection agencies and CX teams
+- [Blog llms.txt](https://blog.8loop.ai/llms.txt) and [full blog text](https://blog.8loop.ai/llms-full.txt): every post as plain text
+- [Privacy policy](https://www.8loop.ai/privacy-policy)
+- [Terms of service](https://www.8loop.ai/terms-of-service)
